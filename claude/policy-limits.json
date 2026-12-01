@@ -30,7 +30,13 @@
     "allow_gmail_file_references": {
       "allowed": false
     },
+    "allow_m365_file_references": {
+      "allowed": false
+    },
     "allow_connector_file_downloads": {
+      "allowed": false
+    },
+    "allow_connector_file_uploads": {
       "allowed": false
     },
     "enforce_web_search_mcp_isolation": {
