@@ -11,6 +11,7 @@
   path = ~/.config/git/work.ndg.gitconfig
 
 [alias]
+  sw = switch
   co = checkout
   ci = commit
   st = status

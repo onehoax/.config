@@ -7,7 +7,7 @@ color-modes = true
 shell = ["bash", "-ic"]
 text-width = 120
 rulers = [120]
-trim-trailing-whitespace = true
+# trim-trailing-whitespace = true
 # Clipboard behavior:
 #
 # Default:
