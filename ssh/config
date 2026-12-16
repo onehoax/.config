@@ -6,7 +6,7 @@ Host bitbucket.org
 Hostname bitbucket.org
 AddressFamily inet
 User git
-IdentityFile ~/.ssh/ndg/bitbucket_key
+IdentityFile ~/.ssh/ndg/bitbucket-key
 IdentitiesOnly yes
 
 # GitLab
@@ -14,31 +14,31 @@ Host gitlab.ndgdevelopment.com
 Hostname gitlab.ndgdevelopment.com
 Port 2222
 User git
-IdentityFile ~/.ssh/ndg/gitlab_key
+IdentityFile ~/.ssh/ndg/gitlab-key
 IdentitiesOnly yes
 
 # GitHub Work
 Host github-work
 Hostname github.com
 User git
-IdentityFile ~/.ssh/ndg/github_key
+IdentityFile ~/.ssh/ndg/github-key
 IdentitiesOnly yes
 
 # GitHub Personal
 Host github-personal
 Hostname github.com
 User git
-IdentityFile ~/.ssh/personal/default_key
+IdentityFile ~/.ssh/personal/default-key
 IdentitiesOnly yes
 
 # GitHub Personal
 Host codeberg.org
 Hostname codeberg.org
 User git
-IdentityFile ~/.ssh/personal/default_key
+IdentityFile ~/.ssh/personal/default-key
 IdentitiesOnly yes
 
 # Default
 Host \*
-IdentityFile ~/.ssh/personal/default_key
+IdentityFile ~/.ssh/personal/default-key
 
